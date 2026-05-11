@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "/home/omkar/Documents/OM/Langchain/venv/bin/python3",
+    "editor.fontFamily": "Fira Code",
+    "editor.fontSize": 16,
+    "editor.fontLigatures": true,
+    "editor.fontWeight": "500"
+}
